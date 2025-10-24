@@ -7,12 +7,12 @@
 ##### Tim: <TG13.4>
 ### PawPal  
 - **Nikola Ivković** 
-- **Alan Miljak** – backend razvoj  
-- **Bruno Cavor** – razvoj  
-- **Antonio Stjepić** – razvoj  
-- **Zvonimir Schönwald** – razvoj  
-- **Vid Veselko** – frontend razvoj  
-- **Nikola Ivković** 
+- **Alan Miljak**  
+- **Bruno Cavor**  
+- **Antonio Stjepić**  
+- **Zvonimir Schönwald** 
+- **Vid Veselko**  
+ 
 ##### Ime: Sarma
 
 ##### Nastavnik: Vlado Sruk
