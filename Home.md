@@ -5,7 +5,7 @@
 # PawPal
 
 ##### Tim: <TG13.4>
-### PawPal  
+### Članovi tima: 
 - **Nikola Ivković** 
 - **Alan Miljak**  
 - **Bruno Cavor**  
