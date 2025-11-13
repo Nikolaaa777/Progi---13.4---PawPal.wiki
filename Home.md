@@ -4,7 +4,7 @@
 ## Fakultet elektrotehnike i računarstva
 # PawPal
 
-##### Tim: <TG13.4>
+##### Tim: TG13.4
 ### Članovi tima: 
 - **Nikola Ivković** 
 - **Alan Miljak**  
