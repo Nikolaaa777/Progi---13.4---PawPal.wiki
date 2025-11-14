@@ -10,3 +10,5 @@ books/SE
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
 7. PlantUML, https://plantuml.com/
+8. https://docs.djangoproject.com/en/5.2/topics/auth/
+9. https://docs.djangoproject.com/en/5.2/topics/db/models/
