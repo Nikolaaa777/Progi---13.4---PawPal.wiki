@@ -12,3 +12,4 @@ books/SE
 7. PlantUML, https://plantuml.com/
 8. https://docs.djangoproject.com/en/5.2/topics/auth/
 9. https://docs.djangoproject.com/en/5.2/topics/db/models/
+10. https://www.geeksforgeeks.org/python/python-django-google-authentication-and-fetching-mails-from-scratch/
