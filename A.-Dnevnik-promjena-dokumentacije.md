@@ -6,7 +6,7 @@
 | 0.4 | Započet rad na cjelini 3. Specifikacija zahtjeva sustava | Bruno Cavor | 12.11.2025. |
 | 0.5 | Napravljena cjelina 4. Arhitektura i dizajn sustava osim organizacije aplikacije | Antonio Stjepić i Bruno Cavor | 12.11.2025. |
 | 0.6 | Nastavljen rad na cjelini 3. Specifikacija zahtjeva sustava | Bruno Cavor | 13.11.2025. |
-| 0.7 | Dovršena cjelina 4. Arhitektura i dizajn sustava | Nikola Ivković i Zvonimir Schonwald | 13.11.2025. |
+| 0.7 | Dovršena cjelina 4. Arhitektura i dizajn sustava | Nikola Ivković i Zvonimir Schönwald | 13.11.2025. |
 | 0.8 | Nastavljen rad na cjelini 3. Specifikacija zahtjeva sustava | Bruno Cavor | 13.11.2025. |
 | 0.9 | Dodatak svih vizualnih elemenata | Bruno Cavor | 14.11.2025. |
 | 1.0 | Preinake u indeksiranju cjelina, ispravak pisanih pogrešaka, formatiranje teksta | Bruno Cavor | 14.11.2025. |
