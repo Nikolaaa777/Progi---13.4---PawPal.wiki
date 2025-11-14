@@ -12,5 +12,5 @@
 | 1.0 | Preinake u indeksiranju cjelina, ispravak pisanih pogrešaka, formatiranje teksta | Bruno Cavor | 14.11.2025. |
 | 1.1 | Dovršen rad na cjelini 3. Specifikacija zahtjeva sustava | Bruno Cavor | 14.11.2025. |
 | 1.2 | Preinaka funkcijskih zahtjeva u 2. cjelini | Bruno Cavor | 14.11.2025. |
-| 1.3 | Izmjena popisa literature | Bruno Cavor | 14.11.2025. |
+| 1.3 | Izmjena popisa literature | Nikola Ivković i Bruno Cavor | 14.11.2025. |
 | 1.4 | Popunjavanje dnevnika promjena dokumentacije | Bruno Cavor | 14.11.2025. |
