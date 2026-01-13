@@ -14,3 +14,4 @@
 | 1.2 | Preinaka funkcijskih zahtjeva u 2. cjelini | Bruno Cavor | 14.11.2025. |
 | 1.3 | Izmjena popisa literature | Nikola Ivković i Bruno Cavor | 14.11.2025. |
 | 1.4 | Popunjavanje dnevnika promjena dokumentacije | Bruno Cavor | 14.11.2025. |
+| 1.5 | Izmjena početne stranice repozitorija | Bruno Cavor | 13.01.2026. |
