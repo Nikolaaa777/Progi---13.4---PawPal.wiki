@@ -13,6 +13,6 @@
 - **Zvonimir Schönwald** 
 - **Vid Veselko**  
  
-## Ime: Sarma
+## Ime tima: Sarma
 
 ## Nastavnik: Vlado Sruk
