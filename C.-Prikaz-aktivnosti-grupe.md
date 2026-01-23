@@ -33,35 +33,36 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 _**Kontinuirano osvježavanje**_
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
+| Stavka | Nikola Ivković | Zvonimir Schonwald | Vid Veselko | Antonio Stjepić | Alan Miljak | Bruno Cavor |
+|------|----------------|--------------------|------------|------------------|-------------|--------------|
+| Upravljanje projektom | 10 | 3 |  |  |  | 15 |
+| Opis projektnog zadatka | 2 |  |  |  |  |  |
+| Funkcionalni zahtjevi | 2 |  |  | 2 |  | 10 |
+| Opis pojedinih obrazaca |  |  |  |  |  | 10 |
+| Dijagram obrazaca |  |  |  | 5 |  | 10 |
+| Sekvencijski dijagrami |  |  |  |  | 5 |  |
+| Opis ostalih zahtjeva |  |  |  |  |  | 1 |
+| Arhitektura i dizajn sustava | 15 |  |  | 5 |  |  |
+| Baza podataka | 5 |  |  | 16 |  | 16 |
+| Dijagram razreda |  |  |  |  |  | 1 |
+| Dijagram stanja |  |  |  |  |  |  |
+| Dijagram aktivnosti |  |  |  |  |  |  |
+| Dijagram komponenti |  |  |  |  |  |  |
+| Korištene tehnologije i alati | 0.5 |  |  |  |  | 0.5 |
+| Ispitivanje programskog rješenja |  |  |  |  | 4 |  |
+| Dijagram razmještaja |  |  |  |  |  |  |
+| Upute za puštanje u pogon |  |  |  |  |  |  |
+| Dnevnik sastajanja |  |  |  |  |  | 1 |
+| Zaključak i budući rad |  |  |  |  |  | 2 |
+| Popis literature |  |  |  |  |  | 1 |
+| Dodatne stavke – podjela izrade aplikacije |  |  |  |  |  |  |
+| Izrada početne stranice |  | 6 |  |  |  | 3 |
+| Izrada baze podataka | 2 |  |  | 2 |  | 2 |
+| Spajanje s bazom podataka | 10 |  |  | 10 | 10 |  |
+| Izrada prezentacije |  |  | 2 |  |  |  |
+| Backend | 100  | 10 |  | 20 | 10 | 10 |
+| Frontend | 10 | 80 |  | 10 |  | 70 |
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
 
 
 # Dijagram pregleda promjena 
