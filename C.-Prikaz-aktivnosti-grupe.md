@@ -1,37 +1,119 @@
-ZVONIMIR
+# Dnevnik sastajanja
 
-TO DO 
+### 1. sastanak – Formiranje tima
+- **Datum:** 10. ožujka 2025.
+- **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
+- **Teme sastanka:**
+  - Upoznavanje članova tima i očekivanja
+    - **LOŠE:** nejasna očekivanja o obvezama
+    - **BOLJE:** dogovorena osnovna pravila suradnje
+  - Definiranje cilja projekta
+  - Otvoren GitHub repozitorij
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
+**Donesene odluke:** Projekt se razvija timski uz tjedne sastanke  
+**Zaduženja:** Svi članovi – pregledati opis projekta
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+---
+
+### 2. sastanak – Podjela uloga
+- **Datum:** 17. ožujka 2025.
+- **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
+- **Teme sastanka:**
+  - Analiza potrebnih uloga u projektu
+  - Podjela odgovornosti:
+    - Voditelj tima
+    - Backend developer
+    - Frontend developer
+    - Dokumentacija i testiranje
+
+**Donesene odluke:** Svaki član ima primarnu i sekundarnu ulogu  
+**Zaduženja:** Voditelj – ažurirati README
+
+---
+
+### 3. sastanak – Planiranje funkcionalnosti
+- **Datum:** 24. ožujka 2025.
+- **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
+- **Teme sastanka:**
+  - Definiranje glavnih funkcionalnosti aplikacije
+  - Postavljanje prioriteta (MVP)
+  - Izrada backlog liste
+
+**Donesene odluke:** Prvo razviti osnovne funkcije  
+**Zaduženja:** Backend – izrada API nacrta
+
+---
+
+### 4. sastanak – Tehnologije i alati
+- **Datum:** 31. ožujka 2025.
+- **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
+- **Teme sastanka:**
+  - Odabir programskog jezika i frameworka
+  - Dogovor oko alata (GitHub, Discord)
+    - **LOŠE:** komunikacija preko više kanala
+    - **BOLJE:** centralizacija komunikacije na Discord
+
+**Donesene odluke:** Koristi se jedan glavni komunikacijski kanal  
+**Zaduženja:** Svi – instalirati potrebne alate
+
+---
+
+### 5. sastanak – Pregled napretka
+- **Datum:** 7. travnja 2025.
+- **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
+- **Teme sastanka:**
+  - Pregled implementiranih funkcionalnosti
+  - Identifikacija problema
+  - Dogovor oko rokova
+
+**Donesene odluke:** Prilagodba vremenskog plana  
+**Zaduženja:** Frontend – dorada UI-a
+
+---
+
+### 6. sastanak – Testiranje i ispravci
+- **Datum:** 14. travnja 2025.
+- **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
+- **Teme sastanka:**
+  - Analiza bugova
+  - Dogovor o načinu testiranja
+  - Evidencija problema na GitHubu
+
+**Donesene odluke:** Obavezno testiranje prije spajanja grana  
+**Zaduženja:** Dokumentacija – opis testnih scenarija
+
+---
+
+### 7. sastanak – Završna priprema
+- **Datum:** 21. travnja 2025.
+- **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
+- **Teme sastanka:**
+  - Završni pregled projekta
+  - Priprema prezentacije i dokumentacije
+  - Dogovor oko predaje projekta
+
+**Donesene odluke:** Projekt spreman za predaju  
+**Zaduženja:** Svi – završni commit i provjera dokumentacije
+
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+
+| Aktivnost | 30.9–6.10 | 7.10–13.10 | 14.10–20.10 | 21.10–27.10 | 28.10–3.11 | 4.11–10.11 | 11.11–17.11 | 18.11–24.11 | 25.11–1.12 | 2.12–8.12 | 9.12–15.12 | 16.12–22.12 | 23.12–29.12 | 30.12–5.1 | 6.1–12.1 | 13.1–19.1 | 20.1–23.1 |
+|----------------------|------------|------------|-------------|-------------|-------------|------------|-------------|-------------|-------------|------------|-------------|-------------|-------------|------------|------------|-------------|------------|
+| Okupljanje tima      | okupljanje tima |            |             |             |             |            |             |             |             |            |             |             |             |            |            |             |            |
+| Pisanje dokumentacije|            | dokumentacija | dokumentacija | dokumentacija | dokumentacija |            |             |             |             |            |             |             |             |            |            |             |            |
+| Razvoj frontenda     |            |            | frontend     | frontend     | frontend     | frontend   |             |             |             |            | frontend    | frontend    |             |            | frontend    | frontend    | frontend   |
+| Razvoj backenda      |            |            |             | backend      | backend      | backend    |             |             |             |            |             |             |             |            | backend     | backend     | backend    |
+| Razvoj baze podataka |            |            | baze podataka| baze podataka|             |            |             |             |             |            |             |             |             |            |            |             | baze podataka |
+| Deployment projekta  |            |            |             | deployment   |             |            |             |             |             |            |             |             |             |            |            |             | deployment |
+
+
+
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
+* Stavke su navedene u krajnje lijevom stupcu.
+* Imena članova su navedena u prvom redu.
 
 | Stavka | Nikola Ivković | Zvonimir Schonwald | Vid Veselko | Antonio Stjepić | Alan Miljak | Bruno Cavor |
 |------|----------------|--------------------|------------|------------------|-------------|--------------|
@@ -39,7 +121,7 @@ _**Kontinuirano osvježavanje**_
 | Opis projektnog zadatka | 2 |  |  |  |  |  |
 | Funkcionalni zahtjevi | 2 |  |  | 2 |  | 10 |
 | Opis pojedinih obrazaca |  |  |  |  |  | 10 |
-| Dijagram obrazaca |  |  |  | 5 |  | 10 |
+| Dijagram obrazaca |  |  |  | 5 |  | 15 |
 | Sekvencijski dijagrami |  |  |  |  | 5 |  |
 | Opis ostalih zahtjeva |  |  |  |  |  | 1 |
 | Arhitektura i dizajn sustava |  |  |  | 5 |  |  |
