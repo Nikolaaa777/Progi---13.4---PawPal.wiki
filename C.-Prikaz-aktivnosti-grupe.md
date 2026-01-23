@@ -42,7 +42,7 @@ _**Kontinuirano osvježavanje**_
 | Dijagram obrazaca |  |  |  | 5 |  | 10 |
 | Sekvencijski dijagrami |  |  |  |  | 5 |  |
 | Opis ostalih zahtjeva |  |  |  |  |  | 1 |
-| Arhitektura i dizajn sustava | 15 |  |  | 5 |  |  |
+| Arhitektura i dizajn sustava |  |  |  | 5 |  |  |
 | Baza podataka | 5 |  |  | 16 |  | 16 |
 | Dijagram razreda |  |  |  |  |  | 1 |
 | Dijagram stanja |  |  |  |  |  |  |
