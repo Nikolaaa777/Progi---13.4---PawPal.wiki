@@ -16,3 +16,5 @@
 | 1.4 | Popunjavanje dnevnika promjena dokumentacije | Bruno Cavor | 14.11.2025. |
 | 1.5 | Izmjena početne stranice repozitorija | Bruno Cavor | 13.01.2026. |
 | 1.6 | Izmjena opisa projektnog zadatka | Bruno Cavor | 13.01.2026. |
+| 1.7 | Izrada cjeline 5. | Vid Veselko | 18.01.2026. |
+| 1.8 | Izrada cjelina 6. | Vid Veselko i Bruno Cavor | 21.01.2026. |
