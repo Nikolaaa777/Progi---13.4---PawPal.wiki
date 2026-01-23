@@ -98,13 +98,14 @@
 * Gantogram
 
 | Aktivnost | 30.9–6.10 | 7.10–13.10 | 14.10–20.10 | 21.10–27.10 | 28.10–3.11 | 4.11–10.11 | 11.11–17.11 | 18.11–24.11 | 25.11–1.12 | 2.12–8.12 | 9.12–15.12 | 16.12–22.12 | 23.12–29.12 | 30.12–5.1 | 6.1–12.1 | 13.1–19.1 | 20.1–23.1 |
-|----------------------|------------|------------|-------------|-------------|-------------|------------|-------------|-------------|-------------|------------|-------------|-------------|-------------|------------|------------|-------------|------------|
-| Okupljanje tima      | okupljanje tima |            |             |             |             |            |             |             |             |            |             |             |             |            |            |             |            |
-| Pisanje dokumentacije|            | dokumentacija | dokumentacija | dokumentacija | dokumentacija |            |             |             |             |            |             |             |             |            |            |             |            |
-| Razvoj frontenda     |            |            | frontend     | frontend     | frontend     | frontend   |             |             |             |            | frontend    | frontend    |             |            | frontend    | frontend    | frontend   |
-| Razvoj backenda      |            |            |             | backend      | backend      | backend    |             |             |             |            |             |             |             |            | backend     | backend     | backend    |
-| Razvoj baze podataka |            |            | baze podataka| baze podataka|             |            |             |             |             |            |             |             |             |            |            |             | baze podataka |
-| Deployment projekta  |            |            |             | deployment   |             |            |             |             |             |            |             |             |             |            |            |             | deployment |
+|----------|-----------|------------|-------------|-------------|------------|------------|-------------|-------------|-------------|------------|-------------|-------------|-------------|-----------|-----------|------------|------------|
+| Okupljanje tima | okupljanje tima | | | | | | | | | | | | | | | | |
+| Pisanje dokumentacije | | dokumentacija | dokumentacija | dokumentacija | dokumentacija | | | | | | | | | | | | dokumentacija |
+| Razvoj frontenda | | | frontend | frontend | frontend | frontend | | | | | frontend | frontend | | | frontend | frontend | frontend |
+| Razvoj backenda | | | | backend | backend | backend | | | | | | | | | backend | backend | backend |
+| Razvoj baza podataka | | | baze podataka | baze podataka | | | | | | | | | | | | | baze podataka |
+| Deplozment projekta | | | | deployment | | | | | | | | | | | | | deployment |
+
 
 
 
