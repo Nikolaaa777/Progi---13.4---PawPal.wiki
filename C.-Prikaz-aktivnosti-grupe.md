@@ -61,7 +61,7 @@ _**Kontinuirano osvježavanje**_
 | Spajanje s bazom podataka | 10 |  |  | 10 | 10 |  |
 | Izrada prezentacije |  |  | 2 |  |  |  |
 | Backend | 100  | 10 |  | 20 | 10 | 10 |
-| Frontend | 10 | 80 |  | 10 |  | 70 |
+| Frontend | 10 | 80 |  | 120 |  | 100 |
 
 
 
