@@ -1,7 +1,7 @@
 # Dnevnik sastajanja
 
 ### 1. sastanak – Formiranje tima
-- **Datum:** 10. ožujka 2025.
+- **Datum:** 10. listopada 2025.
 - **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
 - **Teme sastanka:**
   - Upoznavanje članova tima i očekivanja
@@ -9,6 +9,7 @@
     - **BOLJE:** dogovorena osnovna pravila suradnje
   - Definiranje cilja projekta
   - Otvoren GitHub repozitorij
+  - Kreiran Discord server
 
 **Donesene odluke:** Projekt se razvija timski uz tjedne sastanke  
 **Zaduženja:** Svi članovi – pregledati opis projekta
@@ -16,50 +17,47 @@
 ---
 
 ### 2. sastanak – Podjela uloga
-- **Datum:** 17. ožujka 2025.
+- **Datum:** 16. listopada 2025.
 - **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
 - **Teme sastanka:**
   - Analiza potrebnih uloga u projektu
   - Podjela odgovornosti:
-    - Voditelj tima
-    - Backend developer
-    - Frontend developer
-    - Dokumentacija i testiranje
+    - Voditelj
+    - Backend tim
+    - Frontend tim
+    - Tim za dokumentaciju i testiranje
 
-**Donesene odluke:** Svaki član ima primarnu i sekundarnu ulogu  
-**Zaduženja:** Voditelj – ažurirati README
+**Donesene odluke:** Svaki član ima ulogu.  
+**Zaduženja:** Cijeli tim – izrada opisa projekta
 
 ---
 
 ### 3. sastanak – Planiranje funkcionalnosti
-- **Datum:** 24. ožujka 2025.
+- **Datum:** 30. listopada 2025.
 - **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
 - **Teme sastanka:**
   - Definiranje glavnih funkcionalnosti aplikacije
   - Postavljanje prioriteta (MVP)
-  - Izrada backlog liste
 
 **Donesene odluke:** Prvo razviti osnovne funkcije  
-**Zaduženja:** Backend – izrada API nacrta
+**Zaduženja:** Cijeli tim – izrada funkcijskih zahtjeva
 
 ---
 
 ### 4. sastanak – Tehnologije i alati
-- **Datum:** 31. ožujka 2025.
+- **Datum:** 8. studenoga 2025.
 - **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
 - **Teme sastanka:**
   - Odabir programskog jezika i frameworka
-  - Dogovor oko alata (GitHub, Discord)
-    - **LOŠE:** komunikacija preko više kanala
-    - **BOLJE:** centralizacija komunikacije na Discord
+  - Izrada baze podataka, frontenda i backenda
 
-**Donesene odluke:** Koristi se jedan glavni komunikacijski kanal  
-**Zaduženja:** Svi – instalirati potrebne alate
+**Donesene odluke:** Izrada sustava za prvu predaju.  
+**Zaduženja:** Cijeli tim – izrada segmenata po podtimu
 
 ---
 
 ### 5. sastanak – Pregled napretka
-- **Datum:** 7. travnja 2025.
+- **Datum:** 9. siječnja 2026.
 - **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
 - **Teme sastanka:**
   - Pregled implementiranih funkcionalnosti
@@ -72,7 +70,7 @@
 ---
 
 ### 6. sastanak – Testiranje i ispravci
-- **Datum:** 14. travnja 2025.
+- **Datum:** 16. siječnja 2026.
 - **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
 - **Teme sastanka:**
   - Analiza bugova
@@ -80,12 +78,12 @@
   - Evidencija problema na GitHubu
 
 **Donesene odluke:** Obavezno testiranje prije spajanja grana  
-**Zaduženja:** Dokumentacija – opis testnih scenarija
+**Zaduženja:** Tim za dokumentaciju – opis testnih scenarija
 
 ---
 
 ### 7. sastanak – Završna priprema
-- **Datum:** 21. travnja 2025.
+- **Datum:** 23. siječnja 2026.
 - **Prisustvovali:** Nikola Ivković, Zvonimir Schonwald, Alan Miljak, Vid Veselko, Antonio Stjepić i Bruno Cavor
 - **Teme sastanka:**
   - Završni pregled projekta
@@ -95,8 +93,9 @@
 **Donesene odluke:** Projekt spreman za predaju  
 **Zaduženja:** Svi – završni commit i provjera dokumentacije
 
-
 # Plan rada
+
+* Gantogram
 
 | Aktivnost | 30.9–6.10 | 7.10–13.10 | 14.10–20.10 | 21.10–27.10 | 28.10–3.11 | 4.11–10.11 | 11.11–17.11 | 18.11–24.11 | 25.11–1.12 | 2.12–8.12 | 9.12–15.12 | 16.12–22.12 | 23.12–29.12 | 30.12–5.1 | 6.1–12.1 | 13.1–19.1 | 20.1–23.1 |
 |----------------------|------------|------------|-------------|-------------|-------------|------------|-------------|-------------|-------------|------------|-------------|-------------|-------------|------------|------------|-------------|------------|
